@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Step &amp; Steel — Coming Soon</title>
-  <meta name="description" content="Step & Steel — running and dumbbell training in one plan. Action. Discipline. Results. Coming soon to iPhone and Android.">
+  <title>Step &amp; Steel — Dumbbell Workouts, Running, Yoga &amp; Meditation</title>
+  <meta name="description" content="Step & Steel: dumbbell workouts, running plans, yoga and meditation in one app, with follow-along videos for every rep. Now on the App Store. Try it free for 7 days.">
   <meta name="theme-color" content="#0A0A0A">
 
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://stepandsteel.com/">
-  <meta property="og:title" content="Step & Steel — Coming Soon">
-  <meta property="og:description" content="Running and dumbbell training in one plan. Action. Discipline. Results.">
+  <meta property="og:title" content="Step & Steel — Now on the App Store">
+  <meta property="og:description" content="Dumbbell workouts, running plans, yoga and meditation in one app. Try it free for 7 days.">
   <meta property="og:image" content="https://stepandsteel.com/poster.jpg">
   <meta name="twitter:card" content="summary_large_image">
 
@@ -129,6 +129,51 @@
     .contact a { color: var(--text); text-decoration: none; border-bottom: 1px solid var(--accent); }
     .contact a:hover { color: var(--accent); }
 
+    .cta {
+      margin-top: 22px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      font-family: var(--header);
+      font-weight: 700;
+      font-size: 20px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 16px 30px;
+      border-radius: 999px;
+      white-space: nowrap;
+      opacity: 0;
+      animation: rise 800ms ease-out 800ms forwards;
+    }
+    .cta:hover, .cta:focus-visible { background: #CF5323; }
+    .cta svg { width: 20px; height: 20px; fill: currentColor; }
+    .trial { margin-top: 10px; font-size: 14px; color: var(--steel); opacity: 0; animation: rise 800ms ease-out 850ms forwards; }
+    .features {
+      margin: 26px 0 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      max-width: 40em;
+      opacity: 0;
+      animation: rise 800ms ease-out 950ms forwards;
+    }
+    .features li {
+      font-family: var(--header);
+      font-weight: 500;
+      font-size: 13px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text);
+      border: 1px solid #2A2A2A;
+      border-radius: 999px;
+      padding: 8px 14px;
+    }
     footer a { color: var(--steel); }
     footer {
       margin-top: 20px;
@@ -136,12 +181,17 @@
       color: var(--steel-dark);
     }
 
+    @media (max-width: 480px) {
+      .poster { max-height: 44vh; }
+      .cta { font-size: 17px; padding: 15px 24px; }
+    }
+
     @keyframes rise {
       from { opacity: 0; transform: translateY(12px); }
       to   { opacity: 1; transform: none; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .poster, .soon, .sub, .platforms, .contact { animation: none; opacity: 1; }
+      .poster, .soon, .sub, .platforms, .contact, .cta, .trial, .features { animation: none; opacity: 1; }
     }
   </style>
 </head>
@@ -150,11 +200,24 @@
     <img class="poster" src="poster.jpg" width="1172" height="1342"
          alt="Step &amp; Steel logo above a sculpted athlete holding dumbbells in a dark gym — Action, Discipline, Results">
 
-    <h1 class="soon">Coming <span>Soon</span></h1>
+    <h1 class="soon">Now <span>Live</span></h1>
 
-    <p class="sub">Running and dumbbell training, built into one weekly plan — with follow-along videos for every rep.</p>
+    <p class="sub">Dumbbell workouts, running plans, yoga and meditation in one app — with follow-along videos for every rep.</p>
 
-    <div class="platforms">iPhone <b>•</b> Android</div>
+    <a class="cta" href="https://apps.apple.com/app/id6826960906">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.33 1.9-3.45 1.99-3.5-1.08-1.58-2.77-1.8-3.37-1.82-1.43-.15-2.8.84-3.53.84-.73 0-1.85-.82-3.04-.8-1.56.02-3 .91-3.81 2.31-1.62 2.82-.41 6.99 1.17 9.28.77 1.12 1.69 2.38 2.89 2.33 1.16-.05 1.6-.75 3-.75s1.8.75 3.03.73c1.25-.02 2.04-1.14 2.81-2.26.88-1.3 1.25-2.55 1.27-2.62-.03-.01-2.43-.93-2.45-3.7zM14.07 5.75c.64-.78 1.07-1.85.95-2.92-.92.04-2.03.61-2.69 1.38-.59.68-1.1 1.77-.96 2.82 1.02.08 2.07-.52 2.7-1.28z"/></svg>
+      Download on the App Store
+    </a>
+    <div class="trial">Free for 7 days · iPhone</div>
+
+    <ul class="features">
+      <li>Strength with Steel</li>
+      <li>Workouts with Emma</li>
+      <li>Yoga</li>
+      <li>Running plans</li>
+      <li>Challenges</li>
+      <li>Meditation</li>
+    </ul>
 
     <p class="contact">Questions or support: <a href="mailto:support@stepandsteel.com">support@stepandsteel.com</a></p>
 
